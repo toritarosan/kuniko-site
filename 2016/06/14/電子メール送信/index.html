@@ -21,7 +21,17 @@
 <p>お気軽にお問い合わせください。<br>
 土日、祝日は返信が遅くなります。あらかじめご承知おきください</p>
 <div class="contact">
-<p>メールフォームは準備中です。お電話、FAX、LINE公式アカウントでご連絡ください。</p>
+<section class="mailform-block">
+<h2>メールフォーム</h2>
+<form class="mailform" method="post" action="https://script.google.com/macros/s/AKfycbzvfqwD4fNuzHc4hYHxMNMVmBYBTj6gx5iwythjovsvZKOA53y8pjn7M2bBfyE9YMpTnQ/exec" novalidate>
+<label class="mf-field"><span class="mf-label">お名前<em class="req">必須</em></span><input type="text" name="name" autocomplete="name" maxlength="100" required></label>
+<label class="mf-field"><span class="mf-label">メールアドレス<em class="req">必須</em></span><input type="email" name="email" autocomplete="email" inputmode="email" maxlength="200" required></label>
+<label class="mf-field"><span class="mf-label">題名</span><input type="text" name="subject" maxlength="200"></label>
+<label class="mf-field"><span class="mf-label">メッセージ本文<em class="req">必須</em></span><textarea name="message" rows="8" maxlength="5000" required></textarea></label>
+<input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+<div class="mf-actions"><button type="submit" class="btn btn-send">送信</button><p class="mf-status" role="status" aria-live="polite"></p></div>
+</form>
+</section>
 <dl class="contact-list">
 <dt>電話</dt>
 <dd><a class="tel" href="tel:0423134127">042-313-4127</a><br><span class="small">祝日を除く月～金 9:00～18:00</span></dd>
@@ -58,5 +68,6 @@
 <p class="copyright">&copy; 2026 永鳥司法書士事務所 All rights reserved.</p>
 </div>
 </footer>
+<script src="../../../../assets/form.js" defer></script>
 </body>
 </html>

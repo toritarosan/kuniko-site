@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kuniko.nagatori.com/sitemap.xml
